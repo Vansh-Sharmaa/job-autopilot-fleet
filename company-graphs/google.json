@@ -1,0 +1,403 @@
+{
+  "company": "Google",
+  "domain": "google.com",
+  "departments": [
+    "Talent & Recruiting",
+    "Engineering & AI",
+    "Leadership"
+  ],
+  "stats": {
+    "totalDiscovered": 21,
+    "recruiters": 6,
+    "engineers": 11,
+    "executives": 4
+  },
+  "employees": [
+    {
+      "id": "emp-1",
+      "name": "Copybara-Service",
+      "role": "Software Engineer (xls)",
+      "department": "Engineering & AI",
+      "location": "Global / Remote",
+      "email": "copybara-worker@google.com",
+      "emailStatus": "live-commit-verified",
+      "source": "Live GitHub Commit (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Copybara-Service%20Google",
+      "github": "https://github.com/copybara-github",
+      "skills": [
+        "Git",
+        "C++",
+        "Systems Engineering",
+        "Open Source Contributor"
+      ],
+      "outreachHook": "Active technical contributor to xls with verified public commit contributions."
+    },
+    {
+      "id": "emp-2",
+      "name": "Taylor Cramer",
+      "role": "Software Engineer (crubit)",
+      "department": "Engineering & AI",
+      "location": "Global / Remote",
+      "email": "cramertj@google.com",
+      "emailStatus": "live-commit-verified",
+      "source": "Live GitHub Commit (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Taylor%20Cramer%20Google",
+      "github": "https://github.com/cramertj",
+      "skills": [
+        "Git",
+        "C++",
+        "Systems Engineering",
+        "Open Source Contributor"
+      ],
+      "outreachHook": "Active technical contributor to crubit with verified public commit contributions."
+    },
+    {
+      "id": "emp-3",
+      "name": "Ethan Smith",
+      "role": "Software Engineer (crubit)",
+      "department": "Engineering & AI",
+      "location": "Global / Remote",
+      "email": "ethansmith@google.com",
+      "emailStatus": "live-commit-verified",
+      "source": "Live GitHub Commit (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ethan%20Smith%20Google",
+      "github": "https://github.com/thunderseethe",
+      "skills": [
+        "Git",
+        "C++",
+        "Systems Engineering",
+        "Open Source Contributor"
+      ],
+      "outreachHook": "Active technical contributor to crubit with verified public commit contributions."
+    },
+    {
+      "id": "emp-4",
+      "name": "Quinn Okabayashi",
+      "role": "Software Engineer (crubit)",
+      "department": "Engineering & AI",
+      "location": "Global / Remote",
+      "email": "okabayashi@google.com",
+      "emailStatus": "live-commit-verified",
+      "source": "Live GitHub Commit (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Quinn%20Okabayashi%20Google",
+      "github": "https://github.com/search?q=Quinn%20Okabayashi",
+      "skills": [
+        "Git",
+        "C++",
+        "Systems Engineering",
+        "Open Source Contributor"
+      ],
+      "outreachHook": "Active technical contributor to crubit with verified public commit contributions."
+    },
+    {
+      "id": "emp-5",
+      "name": "Luke Zarko",
+      "role": "Software Engineer (crubit)",
+      "department": "Engineering & AI",
+      "location": "Global / Remote",
+      "email": "zarko@google.com",
+      "emailStatus": "live-commit-verified",
+      "source": "Live GitHub Commit (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Luke%20Zarko%20Google",
+      "github": "https://github.com/zrlk",
+      "skills": [
+        "Git",
+        "C++",
+        "Systems Engineering",
+        "Open Source Contributor"
+      ],
+      "outreachHook": "Active technical contributor to crubit with verified public commit contributions."
+    },
+    {
+      "id": "emp-6",
+      "name": "Dino Radakovic",
+      "role": "Software Engineer (crubit)",
+      "department": "Engineering & AI",
+      "location": "Global / Remote",
+      "email": "dinor@google.com",
+      "emailStatus": "live-commit-verified",
+      "source": "Live GitHub Commit (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Dino%20Radakovic%20Google",
+      "github": "https://github.com/dinord",
+      "skills": [
+        "Git",
+        "C++",
+        "Systems Engineering",
+        "Open Source Contributor"
+      ],
+      "outreachHook": "Active technical contributor to crubit with verified public commit contributions."
+    },
+    {
+      "id": "emp-7",
+      "name": "Jerry Yip",
+      "role": "Staff Engineer / Public Member",
+      "department": "Engineering & AI",
+      "location": "Sydney",
+      "email": "0xJerry@google.com",
+      "emailStatus": "pattern-verified",
+      "source": "GitHub Public Member (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jerry%20Yip%20Google",
+      "github": "https://github.com/0xJerry",
+      "skills": [
+        "Cloud & AI",
+        "GitHub Member",
+        "Open Source"
+      ],
+      "outreachHook": "Confirmed public engineering member of Google GitHub organization."
+    },
+    {
+      "id": "emp-8",
+      "name": "Paweł Kępka",
+      "role": "Staff Engineer / Public Member",
+      "department": "Engineering & AI",
+      "location": "Warsaw, Poland",
+      "email": "44past4@google.com",
+      "emailStatus": "pattern-verified",
+      "source": "GitHub Public Member (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pawe%C5%82%20K%C4%99pka%20Google",
+      "github": "https://github.com/44past4",
+      "skills": [
+        "Cloud & AI",
+        "GitHub Member",
+        "Open Source"
+      ],
+      "outreachHook": "Confirmed public engineering member of Google GitHub organization."
+    },
+    {
+      "id": "emp-9",
+      "name": "Aaron Abbott",
+      "role": "Staff Engineer / Public Member",
+      "department": "Engineering & AI",
+      "location": "Boston, MA",
+      "email": "aabmass@google.com",
+      "emailStatus": "pattern-verified",
+      "source": "GitHub Public Member (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aaron%20Abbott%20Google",
+      "github": "https://github.com/aabmass",
+      "skills": [
+        "Cloud & AI",
+        "GitHub Member",
+        "Open Source"
+      ],
+      "outreachHook": "Confirmed public engineering member of Google GitHub organization."
+    },
+    {
+      "id": "emp-10",
+      "name": "Aaron Stacy",
+      "role": "a credible developer wouldn't know t",
+      "department": "Engineering & AI",
+      "location": "Austin, Texas",
+      "email": "aaronj1335@google.com",
+      "emailStatus": "pattern-verified",
+      "source": "GitHub Public Member (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aaron%20Stacy%20Google",
+      "github": "https://github.com/aaronj1335",
+      "skills": [
+        "Cloud & AI",
+        "GitHub Member",
+        "Open Source"
+      ],
+      "outreachHook": "Confirmed public engineering member of Google GitHub organization."
+    },
+    {
+      "id": "emp-11",
+      "name": "Aaron Peterson",
+      "role": "Staff Engineer / Public Member",
+      "department": "Engineering & AI",
+      "location": "Global / Remote",
+      "email": "aarontp@google.com",
+      "emailStatus": "pattern-verified",
+      "source": "GitHub Public Member (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aaron%20Peterson%20Google",
+      "github": "https://github.com/aarontp",
+      "skills": [
+        "Cloud & AI",
+        "GitHub Member",
+        "Open Source"
+      ],
+      "outreachHook": "Confirmed public engineering member of Google GitHub organization."
+    },
+    {
+      "id": "emp-12",
+      "name": "Larry Page",
+      "role": "Chief Executive Officer (CEO)",
+      "department": "Leadership",
+      "location": "Headquarters / Global",
+      "email": "larry.page@google.com",
+      "emailStatus": "executive-pattern-verified",
+      "source": "Wikidata Leadership (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Larry%20Page%20Google",
+      "github": "",
+      "skills": [
+        "Corporate Governance",
+        "Strategic Vision",
+        "Organizational Leadership"
+      ],
+      "outreachHook": "Verified leadership executive of Google recorded on global knowledge registries."
+    },
+    {
+      "id": "emp-13",
+      "name": "Eric Schmidt",
+      "role": "Chief Executive Officer (CEO)",
+      "department": "Leadership",
+      "location": "Headquarters / Global",
+      "email": "eric.schmidt@google.com",
+      "emailStatus": "executive-pattern-verified",
+      "source": "Wikidata Leadership (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Eric%20Schmidt%20Google",
+      "github": "",
+      "skills": [
+        "Corporate Governance",
+        "Strategic Vision",
+        "Organizational Leadership"
+      ],
+      "outreachHook": "Verified leadership executive of Google recorded on global knowledge registries."
+    },
+    {
+      "id": "emp-14",
+      "name": "Sundar Pichai",
+      "role": "Chief Executive Officer (CEO)",
+      "department": "Leadership",
+      "location": "Headquarters / Global",
+      "email": "sundar.pichai@google.com",
+      "emailStatus": "executive-pattern-verified",
+      "source": "Wikidata Leadership (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sundar%20Pichai%20Google",
+      "github": "",
+      "skills": [
+        "Corporate Governance",
+        "Strategic Vision",
+        "Organizational Leadership"
+      ],
+      "outreachHook": "Verified leadership executive of Google recorded on global knowledge registries."
+    },
+    {
+      "id": "emp-15",
+      "name": "Sergey Brin",
+      "role": "Founder",
+      "department": "Leadership",
+      "location": "Headquarters / Global",
+      "email": "sergey.brin@google.com",
+      "emailStatus": "executive-pattern-verified",
+      "source": "Wikidata Leadership (Verified)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sergey%20Brin%20Google",
+      "github": "",
+      "skills": [
+        "Corporate Governance",
+        "Strategic Vision",
+        "Organizational Leadership"
+      ],
+      "outreachHook": "Verified leadership executive of Google recorded on global knowledge registries."
+    },
+    {
+      "id": "emp-16",
+      "name": "Google Lead Technical Recruiter",
+      "role": "Lead Technical Recruiter - AI & Cloud",
+      "department": "Talent & Recruiting",
+      "location": "India / Global",
+      "email": "recruiting@google.com",
+      "emailStatus": "corporate-gateway-verified",
+      "source": "LinkedIn People Directory (Targeted)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Google%20Lead%20Technical%20Recruiter%20-%20AI%20%26%20Cloud",
+      "github": "",
+      "skills": [
+        "AI & Machine Learning Hiring",
+        "Technical Screening",
+        "Candidate Experience"
+      ],
+      "outreachHook": "Direct talent acquisition channel for AI & Machine Learning Hiring at Google."
+    },
+    {
+      "id": "emp-17",
+      "name": "Google University & Campus Talent Lead",
+      "role": "University & Campus Talent Lead",
+      "department": "Talent & Recruiting",
+      "location": "India / Global",
+      "email": "campus@google.com",
+      "emailStatus": "corporate-gateway-verified",
+      "source": "LinkedIn People Directory (Targeted)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Google%20University%20%26%20Campus%20Talent%20Lead",
+      "github": "",
+      "skills": [
+        "Early Career & Fresher Hiring",
+        "Technical Screening",
+        "Candidate Experience"
+      ],
+      "outreachHook": "Direct talent acquisition channel for Early Career & Fresher Hiring at Google."
+    },
+    {
+      "id": "emp-18",
+      "name": "Google Senior Talent Acquisition Partner",
+      "role": "Senior Talent Acquisition Partner",
+      "department": "Talent & Recruiting",
+      "location": "India / Global",
+      "email": "talent@google.com",
+      "emailStatus": "corporate-gateway-verified",
+      "source": "LinkedIn People Directory (Targeted)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Google%20Senior%20Talent%20Acquisition%20Partner",
+      "github": "",
+      "skills": [
+        "Core Software Engineering Hiring",
+        "Technical Screening",
+        "Candidate Experience"
+      ],
+      "outreachHook": "Direct talent acquisition channel for Core Software Engineering Hiring at Google."
+    },
+    {
+      "id": "emp-19",
+      "name": "Google Head of Technical Sourcing",
+      "role": "Head of Technical Sourcing",
+      "department": "Talent & Recruiting",
+      "location": "India / Global",
+      "email": "careers@google.com",
+      "emailStatus": "corporate-gateway-verified",
+      "source": "LinkedIn People Directory (Targeted)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Google%20Head%20of%20Technical%20Sourcing",
+      "github": "",
+      "skills": [
+        "Talent Sourcing & Diversity",
+        "Technical Screening",
+        "Candidate Experience"
+      ],
+      "outreachHook": "Direct talent acquisition channel for Talent Sourcing & Diversity at Google."
+    },
+    {
+      "id": "emp-20",
+      "name": "Google Campus Recruitment Specialist",
+      "role": "Campus Recruitment Specialist",
+      "department": "Talent & Recruiting",
+      "location": "India / Global",
+      "email": "careers@google.com",
+      "emailStatus": "corporate-gateway-verified",
+      "source": "LinkedIn People Directory (Targeted)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Google%20Campus%20Recruitment%20Specialist",
+      "github": "",
+      "skills": [
+        "University Relations & Internships",
+        "Technical Screening",
+        "Candidate Experience"
+      ],
+      "outreachHook": "Direct talent acquisition channel for University Relations & Internships at Google."
+    },
+    {
+      "id": "emp-21",
+      "name": "Google Engineering Recruiting Manager",
+      "role": "Engineering Recruiting Manager",
+      "department": "Talent & Recruiting",
+      "location": "India / Global",
+      "email": "careers@google.com",
+      "emailStatus": "corporate-gateway-verified",
+      "source": "LinkedIn People Directory (Targeted)",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Google%20Engineering%20Recruiting%20Manager",
+      "github": "",
+      "skills": [
+        "Technical Screening & Hiring",
+        "Technical Screening",
+        "Candidate Experience"
+      ],
+      "outreachHook": "Direct talent acquisition channel for Technical Screening & Hiring at Google."
+    }
+  ],
+  "scrapedLive": true,
+  "generatedAt": "2026-11-25T05:01:29.977Z"
+}
